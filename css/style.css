@@ -42,3 +42,57 @@ nav a {
 .item {
     text-align: center; /* Căn giữa chữ và ảnh */
 }
+
+
+/* 3. Style cho nội dung */
+.noi-dung {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+}
+
+/* 4. Style cho tiêu đề (header) */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+/* 5. Style cho thanh điều hướng (nav) */
+nav {
+    background-color: #444;
+    padding: 10px;
+}
+
+/* 6. Style cho phần chính (main) */
+.chinh {
+    background-color: #f4f4f4;
+    font-size: 16px;
+    padding: 20px;
+}
+
+/* 7. Style cho chân trang (footer) */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* 8. Style cho thẻ li (danh sách) */
+li {
+    display: inline-block; /* Hiển thị ngang */
+    width: 200px;         /* Chiều rộng cố định */
+    margin: 10px;
+}
+
+/* 9. Style cho thẻ h1 */
+h1 {
+    text-align: center;
+    font-family: 'Verdana', sans-serif;
+    color: #007bff;
+}
+
+/* 10. Style cho thẻ p (đoạn văn) */
+p {
+    line-height: 1.6; /* Chiều cao dòng */
+}
