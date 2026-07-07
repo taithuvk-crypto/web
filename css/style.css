@@ -1,76 +1,60 @@
-/* Thiết lập cơ bản */
+/* --- Thiết lập chung --- */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    padding: 20px;
-}
-
-/* Định dạng Menu điều hướng */
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 20px;
     padding: 0;
+    line-height: 1.6;
 }
 
-nav a {
-    text-decoration: none;
-    color: #007bff;
-    font-weight: bold;
-}
-
-/* Định dạng thư viện ảnh (Grid) */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    margin-top: 20px;
-}
-
-/* Định dạng hình ảnh trong gallery */
-.gallery img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-}
-.gallery {
-    display: flex;
-    gap: 20px;
-}
-.item {
-    text-align: center; /* Căn giữa chữ và ảnh */
-}
-
-
-/* 3. Style cho nội dung */
-.noi-dung {
-    font-family: 'Arial', sans-serif;
-    font-size: 18px;
-}
-
-/* 4. Style cho tiêu đề (header) */
+/* 4 & 5. Header và Nav */
 header {
     background-color: #333;
     color: white;
     padding: 20px;
+    text-align: center;
 }
 
-/* 5. Style cho thanh điều hướng (nav) */
 nav {
     background-color: #444;
     padding: 10px;
 }
 
-/* 6. Style cho phần chính (main) */
-.chinh {
+/* 6. Phần chính (main) */
+/* Lưu ý: Trong HTML bạn dùng thẻ <main>, không dùng class .chinh nên ta chọn trực tiếp thẻ main */
+main {
     background-color: #f4f4f4;
-    font-size: 16px;
     padding: 20px;
 }
 
-/* 7. Style cho chân trang (footer) */
+/* 8 & 9. Gallery và các mục (li/item) */
+h1 {
+    text-align: center;
+    font-family: 'Verdana', sans-serif;
+    color: #007bff;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none; /* Bỏ dấu chấm tròn nếu là thẻ ul */
+    padding: 0;
+}
+
+.item {
+    text-align: center;
+    width: 200px;
+}
+
+.item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* 7. Chân trang (footer) */
 footer {
     background-color: #222;
     color: white;
@@ -78,21 +62,8 @@ footer {
     text-align: center;
 }
 
-/* 8. Style cho thẻ li (danh sách) */
-li {
-    display: inline-block; /* Hiển thị ngang */
-    width: 200px;         /* Chiều rộng cố định */
-    margin: 10px;
-}
-
-/* 9. Style cho thẻ h1 */
-h1 {
-    text-align: center;
-    font-family: 'Verdana', sans-serif;
-    color: #007bff;
-}
-
-/* 10. Style cho thẻ p (đoạn văn) */
+/* 3 & 10. Nội dung và thẻ p */
 p {
-    line-height: 1.6; /* Chiều cao dòng */
+    font-size: 16px;
+    margin-bottom: 10px;
 }
